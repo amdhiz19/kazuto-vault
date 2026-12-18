@@ -1,0 +1,12 @@
+{
+  "akun": [
+    {
+      "nama": "contoh",
+      "host": "mail.example.go.id",
+      "port": 993,
+      "username": "user@example.go.id",
+      "password": "ISI_DI_KOMPUTER_AGENT_BUKAN_DI_REPO",
+      "tujuan": "pribadi"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+private.pem
+*.pem
+kredensial.json
+config.json
+seen.json
+__pycache__/
