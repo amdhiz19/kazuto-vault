@@ -6,7 +6,7 @@ Dibuat untuk konteks **Muse** (agent pribadi bernama Kazuto), tetapi mekanismeny
 
 ## Kenapa ada alat ini
 
-- Secure Vault bawaan Muse hanya menyimpan satu login per domain. Untuk domain yang punya banyak subdomain dengan akun berbeda (misalnya e-Kinerja memakai NIP, webmail dan panel memakai email), login bisa saling menimpa.
+- Secure Vault bawaan Muse hanya menyimpan satu login per domain. Untuk domain yang punya banyak subdomain dengan akun berbeda (misalnya satu layanan memakai nomor identitas pegawai, layanan lain memakai email), login bisa saling menimpa.
 - Mengirim kata sandi lewat chat tidak aman dan tercatat di riwayat percakapan.
 - Kazuto Vault menyelesaikan keduanya: pengguna mengisi formulir, kata sandi dienkripsi di browser pengguna, dan hanya agent yang punya kunci privat yang bisa membukanya.
 

@@ -12,7 +12,7 @@ def dec(v):
 out=[]
 for d in creds:
     if 'IMAP' not in d.get('layanan','') or d.get('tujuan')!=tujuan: continue
-    M=imaplib.IMAP4_SSL(d.get('url') or 'mail.baritoutarakab.go.id',993)
+    M=imaplib.IMAP4_SSL(d.get('url') or 'mail.example.com',993)
     M.login(d['username'],d['password']); M.select('INBOX',readonly=True)
     typ,data=M.search(None,'ALL'); ids=data[0].split()[-30:]
     for i in ids:
